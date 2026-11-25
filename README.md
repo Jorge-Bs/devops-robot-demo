@@ -39,3 +39,9 @@ python -m pytest
 
 Las pruebas cubren una distancia segura, una distancia insuficiente, el límite
 de `0.5` y una distancia no válida.
+
+## Preguntas de la práctica
+
+### ¿Qué ocurre exactamente en el valor límite de 0.5 metros?
+
+El valor que devuelve es False.
