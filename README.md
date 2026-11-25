@@ -1,0 +1,41 @@
+# DevOps Robot Demo
+
+Proyecto sencillo en Python que comprueba si un robot puede moverse con
+seguridad según la distancia disponible.
+
+## Requisitos
+
+- Python
+- Dependencias indicadas en `requirements.txt` (pytest para ejecutar las pruebas)
+
+## Instalación
+
+Instala las dependencias con:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Uso
+
+La función `can_move(distance)` del módulo `robot` devuelve `True` si la
+distancia es estrictamente superior a `0.5`; en caso contrario, devuelve
+`False`. Si la distancia es negativa, lanza una excepción `ValueError`.
+
+```python
+from robot import can_move
+
+print(can_move(1.0))  # True
+print(can_move(0.5))  # False
+```
+
+## Pruebas
+
+Ejecuta la suite de pruebas con:
+
+```bash
+python -m pytest
+```
+
+Las pruebas cubren una distancia segura, una distancia insuficiente, el límite
+de `0.5` y una distancia no válida.
