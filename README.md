@@ -52,6 +52,32 @@ El CI es lanzado al realizar un push o una pull request a la rama main, y se eje
 
 ## ¿Qué ocurriría si se modifica el código sin ejecutar las pruebas localmente?
 
-No hay garantia de que los nuevos cambios pasen las pruebas que se lancen en CI, destancando dos casos:
-- Se añade nuevo codigo y no se añaden test, entonces y para este punto de la práctica, el CI resultaria en Ok.
+No hay garantía de que los nuevos cambios pasen las pruebas que se lancen en CI, destacando dos casos:
+- Se añade nuevo codigo y no se añaden test, entonces y para este punto de la práctica, el CI resultaría en Ok.
 - Se modifica el comportamiento de la lógica existente, entonces, es posible que los test no se ejecuten correctamente, resultando en un fail del CI.
+
+# ¿Por qué una etiqueta de versión no equivale a desplegar en producción?
+
+Una etiqueta de version indica un punto donde se ha añadido contenido nuevo, correcciones a la version anterior o simplemente una marca para organizar el codigo, pero para que esta se despliegue tendrá que pasar por otros controles y procesos de aceptación adicionales.
+
+# ¿Qué aporta ejecutar las pruebas en GitHub Actions en vez de solo localmente?
+
+Aporta la capacidad de ejecutar pruebas en un entorno recién creado, sin posibles dependencias que pudieran darse en la maquina local, y también la ejecución sobre hardware diferente.
+
+# ¿Qué sucede cuando un Pull Request contiene un fallo?
+
+Normalmente si contiene un fallo, se deniega dicha pull request y recibe una retroalimentación.
+
+# ¿Para qué sirve proteger main?
+
+Para evitar que llegue contenido a la rama principal sin tener antes una aprobación.
+
+# ¿En qué se diferencian CI, Continuous Delivery y Continuous Deployment?
+
+- CI: Consiste en integrar los cambios de código en la rama principal y verificarlos de forma automática.
+- Continuous Delivery: Amplía CI asegurando que cualquier cambio validado pueda empaquetarse y desplegarse de forma segura y repetible en entornos previos y, cuando se decida y apruebe, pase este a producción.
+- Continuous Deployment: todo cambio que supere las pruebas automatizadas se despliega automáticamente en producción, sin aprobación manual previa, es decir, Continuous Delivery sin necesidad de aprobación y despliegue manual.
+
+# ¿Es suficiente superar cuatro pruebas para desplegar software en un robot físico? Justifica tu respuesta.
+
+No, no es suficiente, ya que el software de un robot no se comporta igual en un entorno simulado respecto a uno real.
