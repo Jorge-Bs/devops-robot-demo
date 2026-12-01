@@ -1,6 +1,6 @@
 # DevOps Robot Demo
 
-Proyecto sencillo en Python que comprueba si un robot puede moverse con
+Proyecto sencillo en Python, para el aprendizaje de DevOps, que simula la comprobacion de si un robot puede moverse con
 seguridad según la distancia disponible.
 
 ## Requisitos
@@ -81,3 +81,7 @@ Para evitar que llegue contenido a la rama principal sin tener antes una aprobac
 # ¿Es suficiente superar cuatro pruebas para desplegar software en un robot físico? Justifica tu respuesta.
 
 No, no es suficiente, ya que el software de un robot no se comporta igual en un entorno simulado respecto a uno real.
+
+# ¿Qué controles añadirías antes de autorizar un despliegue real en un robot móvil?
+
+Un conjunto de pruebas en unos entornos controlados, con su tasa de aciertos y fallos, estos entornos serían un conjunto de pruebas en un circuito digital, y la repeticion de las pruebas en un circuito físico.
